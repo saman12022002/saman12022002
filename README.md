@@ -8,7 +8,7 @@ Filmmaker & Content Creator interested in Python, automation, developer tools an
 
 ## Verified OSS Contributions
 
-No verified upstream contributions are listed here yet.
+- [Dust: clarify installation section heading](https://github.com/bootandy/dust/pull/675) — documentation PR open, awaiting review.
 
 ## Projects I'm Exploring
 
