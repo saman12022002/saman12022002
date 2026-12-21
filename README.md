@@ -4,7 +4,7 @@ Filmmaker & Content Creator interested in Python, automation, developer tools an
 
 ## Original Projects
 
-Subtitle Quality Checker is a planned Python project for checking SRT subtitle files.
+[Subtitle Quality Checker](https://github.com/saman12022002/subtitle-quality-checker) — a Python tool for checking SRT subtitle files without modifying them.
 
 ## Verified OSS Contributions
 
